@@ -1,0 +1,4 @@
+Dia 1 de Linux
+Aprendi pwd, ls, cd, mkdir, touch
+Aprendi grep y find
+Linux es la base de DevOps
